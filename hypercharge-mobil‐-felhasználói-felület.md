@@ -1,5 +1,5 @@
-<img src="https://github.com/Csaboo64/react_native_kerek/blob/main/assets/images/let%C3%B6lt%C3%A9s.jpg"  width="500" height="auto# "/>
-<img src="https://github.com/Csaboo64/react_native_kerek/blob/main/assets/images/let%C3%B6lt%C3%A9s%20(1).jpg"  width="500" height="auto# "/>
+<img src="https://github.com/Csaboo64/react_native_kerek/blob/main/assets/images/let%C3%B6lt%C3%A9s.jpg"  width="400" height="auto# "/>
+<img src="https://github.com/Csaboo64/react_native_kerek/blob/main/assets/images/let%C3%B6lt%C3%A9s%20(1).jpg"  width="400" height="auto# "/>
 
 # HyperchargeMarket Szerencsekerék – Jelmagyarázat
 
