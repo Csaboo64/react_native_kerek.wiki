@@ -1,7 +1,7 @@
 <img src="https://github.com/Csaboo64/react_native_kerek/blob/main/assets/images/let%C3%B6lt%C3%A9s.jpg"  width="400" height="auto# "/>
 <img src="https://github.com/Csaboo64/react_native_kerek/blob/main/assets/images/let%C3%B6lt%C3%A9s%20(1).jpg"  width="400" height="auto# "/>
 
-# HyperchargeMarket Szerencsekerék – Jelmagyarázat
+# <img src="https://github.com/Moha0170/vizsgaremek2025/blob/main/frontend/hypercharge.png"  width="50" height="auto# "/> HyperchargeMarket Szerencsekerék – Jelmagyarázat
 
 Az alábbi képeken látható a szerencsekerék alkalmazás két állapota: világos mód (bal oldalon) és sötét mód (jobb oldalon).
 
