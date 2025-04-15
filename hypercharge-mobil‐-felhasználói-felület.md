@@ -3,9 +3,8 @@
 
 # <img src="https://github.com/Moha0170/vizsgaremek2025/blob/main/frontend/hypercharge.png"  width="50" height="auto# "/> HyperchargeMarket Szerencsekerék – Jelmagyarázat
 
-Az alábbi képeken látható a szerencsekerék alkalmazás két állapota: világos mód (bal oldalon) és sötét mód (jobb oldalon).
+Az alábbi képeken látható a szerencsekerék alkalmazás két állapota: világos mód (bal oldalon) és sötét mód (középen), valamit a mobil nézet (jobb oldalon).
 
-> **Megjegyzés:** A **második képen** (jobb oldalon) a **sötét mód** van bekapcsolva.
 
 ---
 
