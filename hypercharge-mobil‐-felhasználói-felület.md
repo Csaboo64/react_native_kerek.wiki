@@ -1,6 +1,6 @@
-<img src="https://github.com/Csaboo64/react_native_kerek/blob/main/assets/images/let%C3%B6lt%C3%A9s.jpg"  width="310" height="auto# "/>
-<img src="https://github.com/Csaboo64/react_native_kerek/blob/main/assets/images/let%C3%B6lt%C3%A9s%20(1).jpg"  width="310" height="auto# "/>
-<img src="https://github.com/Csaboo64/react_native_kerek/blob/main/assets/images/IMG_6383.PNG" width="310" height="auto"/>
+<img src="https://github.com/Csaboo64/react_native_kerek/blob/main/assets/images/let%C3%B6lt%C3%A9s.jpg"  width="260" height="auto# "/>
+<img src="https://github.com/Csaboo64/react_native_kerek/blob/main/assets/images/let%C3%B6lt%C3%A9s%20(1).jpg"  width="260" height="auto# "/>
+<img src="https://github.com/Csaboo64/react_native_kerek/blob/main/assets/images/IMG_6383.PNG" width="260" height="auto"/>
 
 # <img src="https://github.com/Moha0170/vizsgaremek2025/blob/main/frontend/hypercharge.png"  width="50" height="auto# "/> HyperchargeMarket Szerencsekerék – Jelmagyarázat
 
