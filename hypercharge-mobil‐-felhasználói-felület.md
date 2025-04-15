@@ -30,7 +30,7 @@ Az alábbi képeken látható a szerencsekerék alkalmazás két állapota: vil�
    - **Sötét módban:** „Világos mód”
 
 6. 🎮 **Játék ikon**  
-   Az alkalmazás játékos részére vagy menüjére mutató ikon.
+   A szerencsekerékre írányító gomb
 
 7. 🌐 **Web ikon**  
-   Valószínűleg egy webshopra vagy információs oldalra vezető gomb.
+   A webshopra valo írányító gomb
